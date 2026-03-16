@@ -1,0 +1,108 @@
+/* aq default stylebs mivcem exla tegebs */
+* {
+    margin: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav {
+    width: 100%;
+    height: 10vh;
+}
+
+/* SATAURI - HTML */
+label {
+    position: relative;
+    font-size: 7vh;
+    top: 1.4vh;
+    color: #30cbc2;
+}
+
+/* is sami chamonatvali: mtavari, siaxleebi, kontaqti */
+a {
+    list-style: none;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 4vh;
+    margin: 3vh;
+    position: relative;
+    left: 4vh;
+    top: 0.5vh;
+    text-shadow: 1px 1px 1px gray;
+
+    color: #565f70;
+    font-weight: bold;
+    transition: 1s;
+}
+
+a:hover {
+    color: #c747fa;
+}
+
+
+/* tarigebi */
+
+div.date-div {
+    margin-left: 1vh;
+}
+
+/* ricxvi */
+
+p.date-number {
+    width: 6vh;
+    height: 6vh;
+    background-color: rgb(150, 6, 183);
+    color: rgb(218, 253, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3vh;
+    position: relative;
+    top: -1vh;
+}
+
+/* tve */
+
+p.date-month {
+    color: rgb(222, 170, 246);
+    font-size: 4vh;
+}
+
+
+/* ragaca teqsti :D */
+p.some-text {
+    font-size: 3vh;
+    padding: 0;
+    margin: 0;
+    color: #4e6fae;
+    font-weight: bold;
+}
+
+
+/* didi teqstis da fotos mxare */
+
+
+div.big-momma {
+    margin-top: -2vh;
+    width: 200vh;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 80vh 100vh;
+}
+
+img {
+    width: 75vh;
+    height: 45vh;
+    position: relative;
+    top: 1vh;
+}
+
+div.grid-container {
+    display: grid;
+    grid-template-columns: 118vh;
+    grid-template-rows: repeat(3, 19vh);
+    font-size: 2.5vh;
+    gap: 0.2vh;
+    color: rgb(90, 89, 89);
+
+    width: 120vh;
+    height: 55vh;
+}
